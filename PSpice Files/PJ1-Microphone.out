@@ -1,0 +1,151 @@
+
+**** 05/27/26 22:26:25 ********* PSpice 9.2 (Mar 2000) ******** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-..."  [ F:\pspicework\...-SCHEMATIC1-....sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "...-SCHEMATIC1-....sim.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Program Files\Orcad\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 5ms 100us 0.01 
+.PROBE V(*) I(*) W(*) D(*) NOISE(*) 
+.INC ".\...-SCHEMATIC1.net" 
+
+
+
+**** INCLUDING ...-SCHEMATIC1.net ****
+* source ...
+R_R8         N00784 N00857  2.5k  
+C_C2         N19453 N17203  10u  
+R_R12         N17232 N12135  200  
+V_V3         N00784 0  
++SIN 0 20mv 1k 0 0 0
+R_R2         0 N19453  1k  
+R_R16         N17601 N17560  10  
+C_C4         0 N02284  100u  
+R_R9         N18562 N12135  45k  
+Q_Q4         N12135 N12866 N268062 TIP41C
+Q_Q1         N12135 N18562 N19453 Q2N2222
+R_R18         N12866 N12135  650  
+R_R4         0 N17203  5k  
+Q_Q5         N12135 N268062 N18185 TIP41C
+R_R19         0 N12866  1k  
+R_R5         0 N18562  44k  
+C_C6         0 N17601  470u  
+V_V1         N12135 0 12VDC
+Q_Q2         N17232 N17203 N02284 Q2N2222
+R_R6         N17203 N12135  33k  
+R_R10         0 N18185  8  
+C_C3         N17232 N17477  100u  
+R_R13         N17477 N12135  5k  
+Q_Q3         N17645 N17477 N17560 Q2N2222
+R_R7         0 N02284  0.5k  
+R_R11         N21300 0  4  
+R_R14         N17645 N12135  85  
+R_R15         0 N17477  4k  
+R_R17         0 N17601  70  
+C_C7         N18185 N21300  1000u  
+C_C5         N17645 N12866  100u  
+C_C1         N00857 N18562  4.7u  
+
+**** RESUMING ...-SCHEMATIC1-....sim.cir ****
+.END
+
+**** 05/27/26 22:26:25 ********* PSpice 9.2 (Mar 2000) ******** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-..."  [ F:\pspicework\...-SCHEMATIC1-....sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               TIP41C          Q2N2222         
+               NPN             NPN             
+          IS  457.500000E-15   14.340000E-15 
+          BF  156.7           255.9          
+          NF    1               1            
+         VAF   50              74.03         
+         IKF    3.296            .2847       
+         ISE    1.346000E-12   14.340000E-15 
+          NE    1.34            1.307        
+          BR    7.639           6.092        
+          NR    1               1            
+         IKR    8.131000E-03                 
+         ISC  604.100000E-15                 
+          NC    2.168                        
+          NK     .5961                       
+          RB     .1            10            
+          RC     .09129         1            
+         CJE  433.000000E-12   22.010000E-12 
+         MJE     .5              .377        
+         CJC  278.700000E-12    7.306000E-12 
+         MJC     .385            .3416       
+          TF   37.340000E-09  411.100000E-12 
+         XTF    1.163           3            
+         VTF   10               1.7          
+         ITF   35.68             .6          
+          TR    1.412000E-06   46.910000E-09 
+         XTB    2.2             1.5          
+          CN    2.42            2.42         
+           D     .87             .87         
+
+
+**** 05/27/26 22:26:25 ********* PSpice 9.2 (Mar 2000) ******** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-..."  [ F:\pspicework\...-SCHEMATIC1-....sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00784)    0.0000 (N00857)    0.0000 (N02284)     .8784 (N12135)   12.0000     
+
+(N12866)    7.2364 (N17203)    1.5355 (N17232)   11.6510 (N17477)    4.7181     
+
+(N17560)    3.9658 (N17601)    3.4700 (N17645)    7.8099 (N18185)    5.9010     
+
+(N18562)    5.3619 (N19453)    4.6780 (N21300)    0.0000 (N268062)    6.6318    
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V3         0.000E+00
+    V_V1        -8.025E-01
+
+    TOTAL POWER DISSIPATION   9.63E+00  WATTS
+
+
+
+          JOB CONCLUDED
+
+          TOTAL JOB TIME             .02
+
