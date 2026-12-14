@@ -52,6 +52,3 @@ Both circuits use `Q2N2222` transistors biased from an $8\text{V DC}$ supply (`V
 ## Repository Structure
 * `*.opj` / `*.dsn` — OrCAD Capture project and schematic files
 * `images/` — Circuit schematics and PSpice simulation plots
-* `docs/` — Full design calculations and lab report (PDF)
-ct and schematic files
-* `docs/` — Full design calculations and simulation report (PDF)
