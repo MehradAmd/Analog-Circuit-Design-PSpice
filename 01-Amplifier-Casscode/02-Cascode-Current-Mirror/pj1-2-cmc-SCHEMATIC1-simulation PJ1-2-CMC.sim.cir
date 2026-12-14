@@ -1,0 +1,17 @@
+** Profile: "SCHEMATIC1-simulation PJ1-2-CMC"  [ F:\pspicework\pj1-2-cmc-SCHEMATIC1-simulation PJ1-2-CMC.sim ] 
+
+** Creating circuit file "pj1-2-cmc-SCHEMATIC1-simulation PJ1-2-CMC.sim.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Program Files\Orcad\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V2 0 8 0.01 
+.PROBE V(*) I(*) W(*) D(*) NOISE(*) 
+.INC ".\pj1-2-cmc-SCHEMATIC1.net" 
+
+
+.END
