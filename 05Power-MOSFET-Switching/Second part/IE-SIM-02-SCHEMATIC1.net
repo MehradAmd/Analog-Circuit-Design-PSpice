@@ -1,0 +1,7 @@
+* source IE-SIM-02
+V_V1         N00144 0 300
+M_M1         N00857 N00483 0 0 IRFPG50
+V_V2         N00358 0  
++PULSE 0 10 1u 1n 1n 10u 20u
+R_R1         N00144 N00857  100  
+R_R3         N00358 N00483  15  
