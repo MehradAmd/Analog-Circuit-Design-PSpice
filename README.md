@@ -13,14 +13,4 @@ A collection of analog and power electronics circuit design and simulation proje
 | 03 | **Two-Stage Miller Op-Amp** | Two-stage CMOS/transistor op-amp topology, Miller compensation capacitor, phase margin, gain-bandwidth product (GBW), Bode plots | [04-Two-Stage-Miller-OpAmp](./04-Two-Stage-Miller-OpAmp) |
 | 04 | **Power MOSFET Switching** | Inductive/resistive switching transients, gate-resistance ($R_G$) parametric sweep, switching vs. conduction energy loss, asymmetric diode–resistor gate drive | [05Power-MOSFET-Switching](./05Power-MOSFET-Switching) |
 
----
 
-## Repository Structure
-```text
-.
-├── 01-Amplifier-Casscode/              # Multi-stage audio amplifier & cascode current mirror
-├── 03-Active-Load-Differential-Pair/   # Differential pair with active load
-├── 04-Two-Stage-Miller-OpAmp/          # Two-stage Miller-compensated operational amplifier
-├── 05Power-MOSFET-Switching/           # Power MOSFET switching & asymmetric gate-drive analysis
-├── LICENSE                             # MIT License
-└── README.md                           # Repository documentation
