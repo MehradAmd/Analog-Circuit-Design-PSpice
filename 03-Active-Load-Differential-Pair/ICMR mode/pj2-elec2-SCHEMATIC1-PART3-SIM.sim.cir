@@ -1,0 +1,18 @@
+** Profile: "SCHEMATIC1-PART3-SIM"  [ c:\users\idehal\desktop\»Œ‘ çÂ«—„\pj2-elec2-schematic1-part3-sim.sim ] 
+
+** Creating circuit file "pj2-elec2-schematic1-part3-sim.sim.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Local Libraries :
+.LIB ".\pj2-elec2.lib" 
+* From [PSPICE NETLIST] section of C:\Program Files\Orcad\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN PARAM Vcm 0 5 0.01 
+.PROBE V(*) I(*) W(*) D(*) NOISE(*) 
+.INC ".\pj2-elec2-SCHEMATIC1.net" 
+
+
+.END

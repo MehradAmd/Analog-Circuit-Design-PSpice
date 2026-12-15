@@ -1,0 +1,20 @@
+* source PJ2-ELEC2
+M_M2         N05996 N05996 N01293 N01293 MyNMOS  
++ L=1u  
++ W=10u         
+M_M4         N05996 N03051 N00402 N00402 MyPMOS  
++ L=1u  
++ W=10u         
+M_M3         N03051 N03051 N00402 N00402 MyPMOS  
++ L=1u  
++ W=10u         
+V_V2         M_UN0001 0 DC {Vcm} 
++SIN {Vcm} 0 0 0 0 180
+V_V1         N00402 0 5Vdc
+I_I1         N01293 0 DC 200uAdc  
+V_V3         N09202 0 DC {Vcm} 
++SIN {Vcm} 0 0 0 0 0
+M_M1         N03051 N09202 N01293 N01293 MyNMOS  
++ L=1u  
++ W=10u         
+.PARAM  Vcm=0 Vid=0

@@ -1,0 +1,15 @@
+* PSpice Model Editor - Version 9.2
+
+*$
+.model MyPMOS PMOS (Level=1 VTO=-0.8 KP=40u LAMBDA=0.05 GAMMA=0.4 PHI=0.6)
+
+*$
+.model MyNMOS NMOS (Level=1 VTO=0.7 KP=120u LAMBDA=0.04 GAMMA=0.4 PHI=0.6)
+
+*$
+.model MyPMOS PMOS (Level=1 VTO=-0.8 KP=40u LAMBDA=0.05 GAMMA=0.4 PHI=0.6)
+
+*$
+.model MyNMOS-1 NMOS (Level=1 VTO=0.7 KP=120u LAMBDA=0.04 GAMMA=0.4 PHI=0.6)
+
+*$
