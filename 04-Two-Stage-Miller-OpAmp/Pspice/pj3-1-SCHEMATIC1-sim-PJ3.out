@@ -1,0 +1,190 @@
+
+**** 07/05/26 11:29:49 ********* PSpice 9.2 (Mar 2000) ******** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim-PJ3"  [ F:\PSpicework\pj3-1-schematic1-sim-pj3.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "pj3-1-schematic1-sim-pj3.sim.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Local Libraries :
+.LIB ".\pj3-1.lib" 
+* From [PSPICE NETLIST] section of C:\Program Files\Orcad\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.AC DEC 10 1 100Meg
+.PROBE V(*) I(*) W(*) D(*) NOISE(*) 
+.INC ".\pj3-1-SCHEMATIC1.net" 
+
+
+
+**** INCLUDING pj3-1-SCHEMATIC1.net ****
+* source PJ3-1
+V_V3         N02687 0 15Vdc
+R_R5         0 N03168  1.4k  
+V_V4         N02714 0 15Vdc
+R_R6         0 N03110  100  
+V_V5         N04169 0 15Vdc
+M_M3         N02343 N02466 N02400 N02343 MbreakP  
++ L=1U  
++ W=100U         
+C_C1         N02466 N02400  2pF  
+Q_Q1         N03079 N03079 N03168 Q2N2222
+V_V6         N02466 0 DC 5Vdc AC 0Vac 
+Q_Q2         N22133 N03079 N03110 Q2N2222
+Q_Q3         N02400 N03079 N03224 Q2N2222
+M_M1         N02741 N23291 N22133 N22133 MbreakN  
++ L=1U  
++ W=100U         
+V_V1         N02343 0 15Vdc
+M_M2         N20406 N02466 N22133 N22133 MbreakN  
++ L=1U  
++ W=100U         
+I_I1         N04169 N03079 DC 200uA  
+R_R1         N20406 N02687  1.88k  
+V_V2         N23291 0 DC 5Vdc AC 1Vac 
+R_R7         0 N03224  100  
+R_R2         N02741 N02714  1.88k  
+
+**** RESUMING pj3-1-schematic1-sim-pj3.sim.cir ****
+.END
+
+**** 07/05/26 11:29:49 ********* PSpice 9.2 (Mar 2000) ******** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim-PJ3"  [ F:\PSpicework\pj3-1-schematic1-sim-pj3.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               Q2N2222         
+               NPN             
+          IS   14.340000E-15 
+          BF  255.9          
+          NF    1            
+         VAF   74.03         
+         IKF     .2847       
+         ISE   14.340000E-15 
+          NE    1.307        
+          BR    6.092        
+          NR    1            
+          RB   10            
+          RC    1            
+         CJE   22.010000E-12 
+         MJE     .377        
+         CJC    7.306000E-12 
+         MJC     .3416       
+          TF  411.100000E-12 
+         XTF    3            
+         VTF    1.7          
+         ITF     .6          
+          TR   46.910000E-09 
+         XTB    1.5          
+          CN    2.42         
+           D     .87         
+
+
+**** 07/05/26 11:29:49 ********* PSpice 9.2 (Mar 2000) ******** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim-PJ3"  [ F:\PSpicework\pj3-1-schematic1-sim-pj3.sim ] 
+
+
+ ****     MOSFET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               MbreakP         MbreakN         
+               PMOS            NMOS            
+       LEVEL    1               1            
+           L  100.000000E-06  100.000000E-06 
+           W  100.000000E-06  100.000000E-06 
+         VTO   -1               1            
+          KP   50.000000E-06  100.000000E-06 
+       GAMMA    0               0            
+         PHI     .6              .6          
+      LAMBDA     .02             .02         
+          IS   10.000000E-15   10.000000E-15 
+          JS    0               0            
+          PB     .8              .8          
+        PBSW     .8              .8          
+          CJ    0               0            
+        CJSW    0               0            
+        CGSO    0               0            
+        CGDO    0               0            
+        CGBO    0               0            
+         TOX    0               0            
+          XJ    0               0            
+       UCRIT   10.000000E+03   10.000000E+03 
+      DIOMOD    1               1            
+         VFB    0               0            
+        LETA    0               0            
+        WETA    0               0            
+          U0    0               0            
+        TEMP    0               0            
+         VDD    0               0            
+       XPART    0               0            
+
+
+**** 07/05/26 11:29:49 ********* PSpice 9.2 (Mar 2000) ******** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-sim-PJ3"  [ F:\PSpicework\pj3-1-schematic1-sim-pj3.sim ] 
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N02343)   15.0000 (N02400)   14.9580 (N02466)    5.0000 (N02687)   15.0000     
+
+(N02714)   15.0000 (N02741)   13.2360 (N03079)     .8502 (N03110)     .1888     
+
+(N03168)     .2492 (N03224)     .1919 (N04169)   15.0000 (N20406)   13.2360     
+
+(N22133)    3.6034 (N23291)    5.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V3        -9.381E-04
+    V_V4        -9.381E-04
+    V_V5        -2.000E-04
+    V_V6         0.000E+00
+    V_V1        -1.909E-03
+    V_V2         0.000E+00
+
+    TOTAL POWER DISSIPATION   5.98E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+          TOTAL JOB TIME             .03
+

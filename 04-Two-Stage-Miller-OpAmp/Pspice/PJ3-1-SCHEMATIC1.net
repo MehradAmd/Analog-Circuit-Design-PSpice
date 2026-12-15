@@ -1,0 +1,26 @@
+* source PJ3-1
+V_V3         N02687 0 15Vdc
+R_R5         0 N03168  1.4k  
+V_V4         N02714 0 15Vdc
+R_R6         0 N03110  100  
+V_V5         N04169 0 15Vdc
+M_M3         N02343 N02466 N02400 N02343 MbreakP  
++ L=1U  
++ W=100U         
+C_C1         N02466 N02400  2pF  
+Q_Q1         N03079 N03079 N03168 Q2N2222
+V_V6         N02466 0 DC 5Vdc AC 0Vac 
+Q_Q2         N22133 N03079 N03110 Q2N2222
+Q_Q3         N02400 N03079 N03224 Q2N2222
+M_M1         N02741 N23291 N22133 N22133 MbreakN  
++ L=1U  
++ W=100U         
+V_V1         N02343 0 15Vdc
+M_M2         N20406 N02466 N22133 N22133 MbreakN  
++ L=1U  
++ W=100U         
+I_I1         N04169 N03079 DC 200uA  
+R_R1         N20406 N02687  1.88k  
+V_V2         N23291 0 DC 5Vdc AC 1Vac 
+R_R7         0 N03224  100  
+R_R2         N02741 N02714  1.88k  
